@@ -16,10 +16,10 @@ class Landing extends Component{
                         />
 
                         <div className="banner-txt">
-                            <h2> Network x Automation Engineer</h2>
+                            <h2> Principal Engineer · Distributed Systems & Agent Platforms</h2>
                             <hr />
 
-                            <p> Python | Networking | Linux | Virtualization | Automation & Orchestration | Cloud | Docker | CI/CD | Rails | React</p>
+                            <p> Cloud Platforms | Distributed Systems | AI Agents | Go | Python | Reliability | Networking</p>
 
                             <div className="social-links">
                                 {/* Github */}

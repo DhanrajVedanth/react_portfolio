@@ -20,10 +20,10 @@ class About extends Component{
                     <Cell col={7}>
                     <div className="about-right">
                         <h4> Who am I ? </h4>
-                        <h7> Graduate Student majoring in Computer Systems Networking and Telecommunications Engineering at NC State.</h7>
+                        <h7> Principal engineer building cloud platforms and the AI agent systems on top of them. MS in Computer Systems Networking and Telecommunications Engineering, NC State.</h7>
                         <hr></hr>
                         <h4>What am I looking for? </h4>
-                        <h7> Internship & full time opportunities. (Impact oriented work!)</h7>
+                        <h7> Hard systems problems where correctness, safety and clear tradeoffs matter. See the Case Studies page for how I think about them.</h7>
                         <hr></hr>
                         <h4> What am I passionate about? </h4>
                             <ul>
