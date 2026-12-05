@@ -235,7 +235,7 @@ export const CASES = [
     status: 'Implemented platform',
     tags: ['Go', 'AWS', 'Event-driven', 'Idempotency'],
     problem: 'Usage billing cannot be treated as an ordinary background job. Duplicate work, partial failures and cross-tenant interference are correctness risks, not just reliability ones.',
-    role: 'Architected and co-developed the Go redesign, building on earlier ownership of tiered billing, marketplace compatibility and cloud workflows.',
+    role: 'Architected and co-developed the Go redesign, building on earlier ownership of billing and cloud workflows.',
     decisions: [
       ['Tenant is the ordering unit', 'Grouped queue semantics prevent overlapping compute for one tenant while different tenants still run in parallel.'],
       ['Compute before publishing', 'Aggregation and credit rules run in deterministic code and are recorded before anything is published downstream.'],
@@ -439,7 +439,7 @@ export const CASES = [
     category: 'Agent platforms',
     subtitle: 'An evidence-backed cockpit for incident triage and reliability',
     status: 'Implemented internal tool',
-    tags: ['FastAPI', 'React', 'Agents', 'Human feedback'],
+    tags: ['React', 'Agents', 'Human feedback'],
     problem: 'On-call teams stitch together logs, tickets, control-plane state, runbooks and deployment changes across many tools while an incident is running.',
     role: 'Architected and built core subsystems including investigation flows, reliability evidence collection and learning workflows. Some supporting features were teammate-owned.',
     decisions: [
@@ -527,12 +527,12 @@ export const CASES = [
 
   {
     id: 'cost-analysis-agent',
-    name: 'Cost & Credit Analysis Agent',
+    name: 'Cost Analysis Agent',
     category: 'Agent platforms',
     subtitle: 'Grounded cloud-cost reasoning with deterministic calculations',
     status: 'Production-facing agent',
     tags: ['Multi-agent', 'Deterministic math', 'Evaluation', 'Kubernetes'],
-    problem: 'Customers need to understand usage, credit runway and potential overage, but a language model should never invent billing math or see data outside its tenant.',
+    problem: 'Customers need to understand usage, spend and potential overage, but a language model should never invent billing math or see data outside its tenant.',
     role: 'Architected and built the agent orchestration and deterministic reporting path, and designed the evaluation strategy and acceptance criteria. The QA suite was implemented by another engineer.',
     decisions: [
       ['Plan, gather, calculate, narrate', 'A lightweight planner and parallel workers acquire scoped data; a deterministic stage owns every monetary value.'],
@@ -551,7 +551,7 @@ export const CASES = [
         title: 'Plan, gather, calculate, narrate',
         description: 'The model plans and explains. Workers retrieve. Deterministic code is the only thing that produces numbers.',
         nodes: [
-          n('q', 'Customer question', 0, 1, 'user', 'Natural language', 'A question about usage, credit runway or spend.'),
+          n('q', 'Customer question', 0, 1, 'user', 'Natural language', 'A question about usage or spend.'),
           n('scope', 'Scope gate', 1, 1, 'control', 'Outside the model', 'Authenticated tenant context is established before any retrieval; phrasing cannot widen it.'),
           n('plan', 'Planner', 2, 1, 'agent', 'Lightweight', 'Maps the question to supported data work.'),
           n('w1', 'Usage worker', 3, 0, 'service', 'Read only', 'Retrieves usage for the tenant.'),
@@ -620,7 +620,7 @@ export const CASES = [
     category: 'Reliability & safety',
     subtitle: 'A conventional backend that makes agent access safe',
     status: 'Implemented platform',
-    tags: ['Go', 'GraphQL', 'Authorization', 'Typed queries'],
+    tags: ['Go', 'Authorization', 'Typed queries'],
     problem: 'People and agents investigating incidents need product-level views of distributed state without direct access to underlying stores or any ambient authority to change things.',
     role: 'Designed the service boundary and the typed-query and tool interface, including how read access and operational actions are kept separate.',
     decisions: [
@@ -703,7 +703,7 @@ export const CASES = [
     subtitle: 'Orchestration, safe upgrades, dual-stack networking, recovery',
     status: 'Implemented cloud features',
     tags: ['AWS', 'Workflows', 'Kubernetes', 'Networking', 'Reliability'],
-    problem: 'Changing a distributed firewall service means coordinating several independent cloud resources while preserving customer traffic and recovering safely when one step fails.',
+    problem: 'Changing a distributed cloud service means coordinating several independent cloud resources while preserving customer traffic and recovering safely when one step fails.',
     role: 'Designed and implemented key orchestration and networking features across successive roles, and led other engineers on major feature integrations and upgrade capabilities.',
     decisions: [
       ['Workflows are state machines', 'Multi-service operations have explicit transitions, completion criteria and compensating paths rather than one opaque script.'],
