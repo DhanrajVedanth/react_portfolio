@@ -1,0 +1,34 @@
+src/components/casestudies.js
+  s_9416b2fe5dca73::t_52c54c6f637b46 1-104
+src/App.js
+  s_9416b2fe5dca73::t_db942fb7076253 15,24
+src/components/casestudies.css
+  s_9416b2fe5dca73::t_d563ceadd78800 1-56
+src/components/casestudies_data.js
+  s_9416b2fe5dca73::t_c6ab8d9df73e1c 302,603
+  s_9416b2fe5dca73::t_4ab7f0e778fe3c 1-301,303-602,604-790
+src/components/main.js
+  s_9416b2fe5dca73::t_db942fb7076253 8,16
+src/components/diagrams.js
+  s_9416b2fe5dca73::t_cb84ca2c8702e0 1-337
+src/components/aboutme.js
+  s_9416b2fe5dca73::t_f5385fd0315cc0 23,26
+src/components/landingpage.js
+  s_9416b2fe5dca73::t_70d2d31320478a 19,22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "1ce16fbb637450a37f261b78788fc763a67c56ae",
+  "prompts": {},
+  "sessions": {
+    "s_9416b2fe5dca73": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "70bec5c7-c4b9-4585-b5c2-bbf9ed0e83a0",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Dhanraj Vedanth Raghunathan <dhanrajvedanth08@gmail.com>"
+    }
+  }
+}

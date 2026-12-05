@@ -1,0 +1,19 @@
+src/components/casestudies_data.js
+  s_9416b2fe5dca73::t_194bcfba6039f4 238,442,530,535,554,623,706
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "61bba948ca99cd8ef39b4d5eca09702dc1953974",
+  "prompts": {},
+  "sessions": {
+    "s_9416b2fe5dca73": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "70bec5c7-c4b9-4585-b5c2-bbf9ed0e83a0",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Dhanraj Vedanth Raghunathan <dhanrajvedanth08@gmail.com>"
+    }
+  }
+}
