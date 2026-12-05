@@ -1,0 +1,26 @@
+asset-manifest.json
+  h_ca7c8ea4db17ef 3-8,10-11,14-15
+index.html
+  h_ca7c8ea4db17ef 1
+static/css/main.a83e1e64.css
+  h_ca7c8ea4db17ef 1-2
+static/css/main.a83e1e64.css.map
+  h_ca7c8ea4db17ef 1
+static/js/main.5ed8886a.js
+  h_ca7c8ea4db17ef 1-3
+static/js/main.5ed8886a.js.LICENSE.txt
+  h_ca7c8ea4db17ef 57-65
+static/js/main.5ed8886a.js.map
+  h_ca7c8ea4db17ef 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "aa4f7109cca4ea4c2b3678f0be15fe08dbf85c0a",
+  "prompts": {},
+  "humans": {
+    "h_ca7c8ea4db17ef": {
+      "author": "Dhanraj Vedanth Raghunathan <dhanrajvedanth08@gmail.com>"
+    }
+  }
+}
